@@ -2,7 +2,7 @@
 
 # Hi, I'm Júnio 👋
 
-**Software Engineer | Backend Engineering | Distributed Systems**
+**Senior Software Engineer | Backend Engineering | Distributed Systems**
 
 I'm a software engineer based in Brazil with over seven years of experience building web applications, APIs, integrations, and backend systems. My work focuses on software architecture, asynchronous processing, performance, reliability, and maintainability.
 
