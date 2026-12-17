@@ -2,15 +2,43 @@
 
 # Olá, eu sou Júnio 👋
 
-**Engenheiro de Software Sênior | Engenharia Backend | Sistemas Distribuídos**
+**Engenheiro de Software Sênior | Backend e Full Stack | Sistemas Distribuídos | Desenvolvimento de Agentes de IA**
 
-Sou engenheiro de software brasileiro, com mais de sete anos de experiência no desenvolvimento de aplicações web, APIs, integrações e sistemas backend. Meu foco está em arquitetura de software, processamento assíncrono, desempenho, confiabilidade e facilidade de manutenção.
+Sou engenheiro de software brasileiro, com mais de sete anos de experiência profissional no desenvolvimento, modernização e manutenção de sistemas de software. Minha atuação reúne arquitetura backend, desenvolvimento full stack e mobile, integrações financeiras, segurança de aplicações, otimização de bancos de dados e entrega de software.
 
-Trabalho principalmente com PHP e Laravel, bancos de dados relacionais e NoSQL, mensageria e Docker. Também tenho experiência Full Stack com frameworks JavaScript e fluxos de desenvolvimento e publicação de aplicações web e mobile. Procuro entender o problema, avaliar alternativas e construir soluções que possam ser testadas, operadas e evoluídas.
+Minha principal experiência recente é com PHP e Laravel, TypeScript, Angular, React, Next.js, Vue.js, bancos relacionais e NoSQL, mensageria e Docker. Também tenho experiência profissional anterior com Java e venho retomando seu ecossistema com Spring Boot em projetos de portfólio.
 
-Em projetos independentes, continuo aprofundando meus conhecimentos em Java, Rust, Go, Python, Ruby e desenvolvimento assistido por IA local. Este perfil reúne o que venho construindo, as decisões técnicas envolvidas e os temas que sigo estudando.
+Desenvolvo agentes de IA e integro modelos de linguagem aos fluxos de engenharia de software. Procuro entender o problema, avaliar alternativas arquiteturais e construir soluções confiáveis, testáveis e evolutivas.
+
+## Resultados profissionais
+
+- Mais de **7 anos** de experiência em engenharia de software, **50+ integrações de APIs**, **12+ aplicações entregues** e **3+ arquiteturas legadas modernizadas** ao longo da carreira.
+- Redução de **97%** no tempo de processamento de notificações em um serviço independente que projetei e implementei.
+- Melhoria de **85%** no desempenho de dashboards SQL.
+- Redução do tempo de inserções em massa de **12 horas para 15 minutos**.
+- Atuação na modernização incremental de um ERP, mantendo sistemas legados e novos serviços em operação.
+
+## Competências de engenharia
+
+- **Backend e arquitetura:** APIs REST, microsserviços, modernização de monólitos, mensageria assíncrona e integração de sistemas.
+- **Sistemas distribuídos:** outbox transacional, idempotência, concorrência, consistência de dados e recuperação de falhas, incluindo implementações de portfólio.
+- **Frontend e mobile:** Angular, React, Next.js, Vue.js, TypeScript, React Native, integração de APIs e builds com Xcode.
+- **Dados e segurança:** modelagem e otimização SQL, autenticação, autorização, segurança de APIs e integridade transacional.
+- **Pagamentos:** Pix, integrações financeiras, cobrança recorrente e webhooks.
+- **Entrega e qualidade:** Docker, CI/CD, Azure Pipelines, SonarQube, testes automatizados e diagnóstico de falhas de build e produção.
+- **Automação:** Python e Apache Airflow.
+
+## Inteligência artificial e desenvolvimento de agentes
+
+Desenvolvo agentes personalizados e skills reutilizáveis, com engenharia de prompts e contexto, organização de conhecimento, restrições de execução, autorização humana e validação baseada em evidências. Utilizo modelos locais com Ollama em ambientes Docker reproduzíveis, preservando artefatos e conhecimento acumulado.
+
+Também utilizo IA no ciclo de desenvolvimento: análise de requisitos, arquitetura, implementação, depuração, testes, revisão de código e documentação.
+
+**Ferramentas:** OpenAI Codex · GitHub Copilot · ChatGPT · Ollama · Python · Docker
 
 ## 🛠️ Tecnologias e ferramentas
+
+As tecnologias abaixo reúnem experiência profissional, projetos independentes e estudos; não representam o mesmo nível de especialização em todas as ferramentas.
 
 ### Linguagens
 
@@ -26,7 +54,7 @@ Em projetos independentes, continuo aprofundando meus conhecimentos em Java, Rus
 
 ### Mobile e PWA
 
-![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white) ![TWA](https://img.shields.io/badge/TWA-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white) ![Bubblewrap](https://img.shields.io/badge/Bubblewrap-4285F4?style=for-the-badge&logo=android&logoColor=white) ![Android SDK](https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=black) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white) ![TWA](https://img.shields.io/badge/TWA-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white) ![Bubblewrap](https://img.shields.io/badge/Bubblewrap-4285F4?style=for-the-badge&logo=android&logoColor=white) ![Android SDK](https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=black) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### Bancos de dados e cache
 
@@ -42,11 +70,11 @@ Em projetos independentes, continuo aprofundando meus conhecimentos em Java, Rus
 
 ### Testes e qualidade
 
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge) ![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=testcontainers&logoColor=white) ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![jsdom](https://img.shields.io/badge/jsdom-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=for-the-badge&logo=php&logoColor=white) ![Mockery](https://img.shields.io/badge/Mockery-6C5CE7?style=for-the-badge&logo=php&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Go Testing](https://img.shields.io/badge/Go%20Testing-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge) ![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=testcontainers&logoColor=white) ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![jsdom](https://img.shields.io/badge/jsdom-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=for-the-badge&logo=php&logoColor=white) ![Mockery](https://img.shields.io/badge/Mockery-6C5CE7?style=for-the-badge&logo=php&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Go Testing](https://img.shields.io/badge/Go%20Testing-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 ### Desenvolvimento e infraestrutura
 
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Azure Pipelines](https://img.shields.io/badge/Azure%20Pipelines-0078D7?style=for-the-badge&logo=azurepipelines&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![System Design](https://img.shields.io/badge/System%20Design-34495E?style=for-the-badge) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-2C3E50?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Azure Pipelines](https://img.shields.io/badge/Azure%20Pipelines-0078D7?style=for-the-badge&logo=azurepipelines&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![System Design](https://img.shields.io/badge/System%20Design-34495E?style=for-the-badge) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-2C3E50?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### Outras tecnologias
 
@@ -66,17 +94,17 @@ Plataforma local-first para leitura técnica, organização de conhecimento de e
 
 **Tecnologias:** Ruby · Ruby on Rails · Next.js · TypeScript · PostgreSQL · Docker · Ollama · Python · Markdown
 
+### [Go Image Optimizer](https://github.com/juniocr26/go-image-optimizer)
+
+Aplicação concluída de processamento de imagens com serviço HTTP em Go e interface Next.js. Oferece compressão, redimensionamento, conversão de formatos e pré-visualizações compatíveis com o navegador. O backend detecta formatos pelo conteúdo, aplica limites de upload e pixels, trata orientação EXIF, utiliza codecs específicos, retorna erros explícitos e realiza desligamento controlado. O comportamento HTTP e o processamento de imagens contam com testes automatizados.
+
+**Tecnologias:** Go · net/http · WebP · AVIF · libheif · Next.js · React · TypeScript · Tailwind CSS · Docker
+
 ### [Payment Reconciliation Lab](https://github.com/juniocr26/payment-reconciliation-lab)
 
 Projeto de portfólio backend em evolução, redirecionado de uma aplicação anterior de comércio. O fluxo de conciliação planejado irá comparar registros locais de pagamentos com pagamentos de teste do Stripe, distinguir divergências de falhas de APIs externas e permitir inspecionar regras de comparação, execuções repetidas e evidências de auditoria em uma interface Angular. O fluxo de conciliação ainda está em desenvolvimento.
 
 **Tecnologias:** Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Angular · TypeScript · PostgreSQL · Flyway · Stripe · Maven · JUnit · Mockito · Testcontainers · Vitest · Docker
-
-### VivaBem
-
-Plataforma independente de atendimento psicológico em desenvolvimento. Seu ecossistema utiliza Laravel, Node.js, APIs REST, mensageria assíncrona, agendamentos, integrações de pagamento, notificações e comunicação em tempo real. Também desenvolvo ferramentas técnicas internas para inspeção de infraestrutura, bancos de dados, filas e logs da aplicação. A plataforma inclui uma PWA e um aplicativo Android com Trusted Web Activity. O repositório é privado; por isso, a descrição permanece em nível geral.
-
-**Tecnologias:** PHP · Laravel · Node.js · Alpine.js · Tailwind CSS · RabbitMQ · Redis · MySQL · MongoDB · Stripe Connect · Mercado Pago · WebSockets · Docker · PWA · TWA · Bubblewrap
 
 ### [URL Shortener](https://github.com/juniocr26/url-shortener)
 
@@ -90,16 +118,16 @@ CLI concluída em Python, sem dependências externas, para conferir chaves de ar
 
 **Tecnologias:** Python · argparse · pathlib · unittest
 
-### [Go Image Optimizer](https://github.com/juniocr26/go-image-optimizer)
+### VivaBem
 
-Aplicação concluída de processamento de imagens com serviço HTTP em Go e interface Next.js. Oferece compressão, redimensionamento, conversão de formatos e pré-visualizações compatíveis com o navegador. O backend detecta formatos pelo conteúdo, aplica limites de upload e pixels, trata orientação EXIF, utiliza codecs específicos, retorna erros explícitos e realiza desligamento controlado. O comportamento HTTP e o processamento de imagens contam com testes automatizados.
+Plataforma independente de atendimento psicológico em desenvolvimento. Seu ecossistema utiliza Laravel, Node.js, APIs REST, mensageria assíncrona, agendamentos, integrações de pagamento, notificações e comunicação em tempo real. Também desenvolvo ferramentas técnicas internas para inspeção de infraestrutura, bancos de dados, filas e logs da aplicação. A plataforma inclui uma PWA e um aplicativo Android com Trusted Web Activity. O repositório é privado; por isso, a descrição permanece em nível geral.
 
-**Tecnologias:** Go · net/http · WebP · AVIF · libheif · Next.js · React · TypeScript · Tailwind CSS · Docker
+**Tecnologias:** PHP · Laravel · Node.js · Alpine.js · Tailwind CSS · RabbitMQ · Redis · MySQL · MongoDB · Stripe Connect · Mercado Pago · WebSockets · Docker · PWA · TWA · Bubblewrap
 
-## 📚 Em estudo e aprofundamento
+## Aprendizado contínuo e portfólio
 
-Java · Spring Boot · Rust · Go · Python · Ruby · Ruby on Rails · Local AI Agents · LLMs · Next.js · Distributed Systems · System Design · Backend Architecture · Reliability · Scalability
+Continuo aprofundando arquitetura de software, confiabilidade, escalabilidade e desenvolvimento de agentes de IA. Meus projetos públicos também exploram Rust, Go, Python, Ruby on Rails e Java com Spring Boot, complementando minha experiência profissional anterior e atual.
 
-## 📫 Contato
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/juniorosa/) · [GitHub](https://github.com/juniocr26)
