@@ -2,7 +2,7 @@
 
 # Olá, eu sou Júnio 👋
 
-**Engenheiro de Software | Engenharia Backend | Sistemas Distribuídos**
+**Engenheiro de Software Sênior | Engenharia Backend | Sistemas Distribuídos**
 
 Sou engenheiro de software brasileiro, com mais de sete anos de experiência no desenvolvimento de aplicações web, APIs, integrações e sistemas backend. Meu foco está em arquitetura de software, processamento assíncrono, desempenho, confiabilidade e facilidade de manutenção.
 
